@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qurat-ul-ain Wahaj | Senior SEO Executive</title>
+<meta name="description" content="Senior SEO Executive & Digital Marketing Strategist with 4 years of international experience across USA, Malaysia, UAE and Bahrain.">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --blue: #1A56A0;
+    --blue-dark: #0f3d7a;
+    --blue-light: #E8F0FB;
+    --blue-mid: #3b7dd8;
+    --text: #1a1a2e;
+    --muted: #5a5a72;
+    --bg: #f7f8fc;
+    --white: #ffffff;
+    --border: #d8e4f0;
+    --tag-bg: #e8f0fb;
+  }
+
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+
+  /* HERO HEADER */
+  .hero {
+    background: linear-gradient(135deg, #0f3d7a 0%, #1A56A0 50%, #2a6fc7 100%);
+    color: white;
+    padding: 56px 48px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 320px; height: 320px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -40px;
+    width: 240px; height: 240px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 50%;
+  }
+  .hero-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .hero-left h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+  }
+  .hero-left .title {
+    font-size: 1rem;
+    color: #a8c8ff;
+    font-weight: 400;
+    margin-bottom: 20px;
+  }
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .badge {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.78rem;
+    color: #d0e8ff;
+  }
+  .hero-right {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 220px;
+  }
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.88rem;
+    color: #c8dfff;
+  }
+  .contact-item .icon {
+    width: 28px; height: 28px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+  }
+  .contact-item a { color: #c8dfff; text-decoration: none; }
+  .contact-item a:hover { color: white; }
+
+  /* NAV DOTS */
+  .nav-bar {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+  .nav-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 48px;
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+  }
+  .nav-inner a {
+    display: block;
+    padding: 14px 18px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  .nav-inner a:hover { color: var(--blue); border-bottom-color: var(--blue-mid); }
+
+  /* MAIN */
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 48px 80px;
+  }
+
+  /* SECTION */
+  section { margin-bottom: 48px; }
+  .section-title {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--blue-light);
+  }
+
+  /* SUMMARY */
+  .summary-text {
+    font-size: 0.97rem;
+    color: var(--muted);
+    line-height: 1.8;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--blue);
+    border-radius: 0 10px 10px 0;
+    padding: 20px 24px;
+  }
+
+  /* SKILLS GRID */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+  }
+  .skill-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+  }
+  .skill-card h3 {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--blue);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .skill-card h3 .dot {
+    width: 6px; height: 6px;
+    background: var(--blue);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag {
+    background: var(--tag-bg);
+    color: var(--blue-dark);
+    border-radius: 4px;
+    padding: 3px 10px;
+    font-size: 0.75rem;
+    font-weight: 500;
+  }
+
+  /* EXPERIENCE */
+  .job {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-bottom: 20px;
+    position: relative;
+  }
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+  }
+  .job-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .job-date {
+    font-size: 0.78rem;
+    background: var(--blue-light);
+    color: var(--blue-dark);
+    border-radius: 20px;
+    padding: 3px 12px;
+    white-space: nowrap;
+    font-weight: 600;
+  }
+  .job-company {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--blue);
+    margin-bottom: 2px;
+  }
+  .job-meta {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+  .job ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .job ul li {
+    font-size: 0.88rem;
+    color: var(--muted);
+    padding-left: 18px;
+    position: relative;
+    line-height: 1.6;
+  }
+  .job ul li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--blue-mid);
+    font-size: 0.7rem;
+    top: 3px;
+  }
+
+  /* EDU + CERTS */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  @media (max-width: 600px) { .two-col { grid-template-columns: 1fr; } }
+
+  .edu-card, .cert-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 22px;
+  }
+  .edu-item { margin-bottom: 16px; }
+  .edu-item:last-child { margin-bottom: 0; }
+  .edu-degree {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+  .edu-school {
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .cert-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .cert-list li {
+    font-size: 0.88rem;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .cert-check {
+    width: 20px; height: 20px;
+    background: #e6f4ea;
+    color: #2e7d32;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px;
+    flex-shrink: 0;
+    font-weight: 700;
+  }
+
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 0.8rem;
+    color: #aaa;
+    border-top: 1px solid var(--border);
+    background: var(--white);
+  }
+
+  /* PRINT */
+  @media print {
+    .nav-bar { display: none; }
+    main { padding: 20px; }
+    .hero { padding: 32px; }
+  }
+
+  @media (max-width: 640px) {
+    .hero { padding: 36px 24px; }
+    main { padding: 28px 20px 60px; }
+    .nav-inner { padding: 0 20px; }
+    .hero-left h1 { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <h1>Qurat-ul-ain Wahaj</h1>
+      <p class="title">Senior SEO Executive &amp; Digital Marketing Strategist</p>
+      <div class="badge-row">
+        <span class="badge">4 Years Experience</span>
+        <span class="badge">USA · Malaysia · UAE · Bahrain</span>
+        <span class="badge">Open to Remote Roles</span>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="contact-item">
+        <div class="icon">📍</div>
+        <span>Shadman Town, Karachi, Pakistan</span>
+      </div>
+      <div class="contact-item">
+        <div class="icon">📞</div>
+        <span>+92 332 3463920</span>
+      </div>
+      <div class="contact-item">
+        <div class="icon">✉</div>
+        <a href="mailto:quratulainwahaj@gmail.com">quratulainwahaj@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <div class="icon">🌐</div>
+        <span>Available Globally (Remote)</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav-bar">
+  <div class="nav-inner">
+    <a href="#summary">Summary</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+  </div>
+</nav>
+
+<main>
+
+  <section id="summary">
+    <div class="section-title">Professional Summary</div>
+    <p class="summary-text">
+      Results-driven Senior SEO Executive and Digital Marketing Strategist with 4 years of international experience across the USA, Malaysia, UAE, and Bahrain markets. Specializing in full-funnel SEO strategy — on-page, off-page, technical — combined with AI-assisted content creation, topical authority building, and paid advertising. Proven ability to lead multi-brand SEO programs, produce publication-ready content clusters, and deliver measurable organic growth for education, wellness, and service-based industries. Actively building a client portfolio targeting local businesses in the Philadelphia metro area while managing concurrent roles across two agencies.
+    </p>
+  </section>
+
+  <section id="skills">
+    <div class="section-title">Core Competencies</div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3><span class="dot"></span>SEO Strategy</h3>
+        <div class="tag-list">
+          <span class="tag">On-Page SEO</span>
+          <span class="tag">Off-Page SEO</span>
+          <span class="tag">Technical SEO</span>
+          <span class="tag">Local SEO</span>
+          <span class="tag">Schema Markup</span>
+          <span class="tag">Backlink Strategy</span>
+          <span class="tag">Topical Authority</span>
+          <span class="tag">AEO / AI Overviews</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3><span class="dot"></span>Content & AI Writing</h3>
+        <div class="tag-list">
+          <span class="tag">SEO Blog Strategy</span>
+          <span class="tag">Content Clusters</span>
+          <span class="tag">Content Audits</span>
+          <span class="tag">ChatGPT</span>
+          <span class="tag">Jasper</span>
+          <span class="tag">FAQ Schema</span>
+          <span class="tag">Landing Page Copy</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3><span class="dot"></span>Paid Advertising</h3>
+        <div class="tag-list">
+          <span class="tag">Meta Ads Manager</span>
+          <span class="tag">Google Ads</span>
+          <span class="tag">Performance Max</span>
+          <span class="tag">Display Ads</span>
+          <span class="tag">Lead Generation</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3><span class="dot"></span>Tools & Platforms</h3>
+        <div class="tag-list">
+          <span class="tag">Ahrefs</span>
+          <span class="tag">SEMrush</span>
+          <span class="tag">SE Ranking</span>
+          <span class="tag">Screaming Frog</span>
+          <span class="tag">GSC</span>
+          <span class="tag">GA4</span>
+          <span class="tag">WordPress</span>
+          <span class="tag">Shopify</span>
+          <span class="tag">HubSpot</span>
+          <span class="tag">Zoho CRM</span>
+          <span class="tag">Brevo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-title">Professional Experience</div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">Senior SEO Executive & Digital Marketing Strategist</div>
+        <span class="job-date">Aug 2024 – Present</span>
+      </div>
+      <div class="job-company">ACE Education – World Best Services LLC</div>
+      <div class="job-meta">Malaysia · UAE · Bahrain &nbsp;|&nbsp; Remote</div>
+      <ul>
+        <li>Lead comprehensive SEO strategy across 5+ regional education websites covering on-page optimization, internal linking, keyword targeting, and content structuring.</li>
+        <li>Produced 30-day and 6-week topical authority content calendars with 63+ blog posts targeting competitive tutoring and education markets (A-Level, IGCSE, CIMP, language training).</li>
+        <li>Executed off-page SEO through link-building campaigns, guest posting, and digital PR to strengthen domain authority across all ACE brand properties.</li>
+        <li>Conducted full technical SEO audits — resolving crawl errors, improving Core Web Vitals, implementing schema markup (FAQ, LocalBusiness), and ensuring mobile-first compliance.</li>
+        <li>Built blog cluster strategies, competitor analyses, and structured content outlines with FAQ schema guidance for the Mont Kiara tutoring market.</li>
+        <li>Created meta titles and descriptions for 27+ pages of ACE Language Centre with search-intent alignment.</li>
+        <li>Planned and ran Meta Ads and Google Ads campaigns to drive lead generation, enrollments, and brand awareness across multi-country markets.</li>
+        <li>Developed and maintained WordPress websites including theme customization, plugin management, page building, and performance optimization.</li>
+        <li>Managed multi-country marketing operations including Brevo email campaigns and CRM-driven lead workflows in Zoho CRM and HubSpot.</li>
+        <li>Produced client-facing strategy PowerPoint presentations and full website audit reports for ACE Education Bahrain and ACE Web Services.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">SEO Executive</div>
+        <span class="job-date">Nov 2024 – Present</span>
+      </div>
+      <div class="job-company">14KBsol – U.S.-based Digital Marketing Agency</div>
+      <div class="job-meta">USA Clients &nbsp;|&nbsp; Remote</div>
+      <ul>
+        <li>Lead SEO strategy for U.S. clients including medical and wellness practices, consistently improving keyword rankings and organic traffic metrics.</li>
+        <li>Produced full blog cluster strategies and content outlines for clients such as Hamilton Wellness (NJ) and Deptford Medical Center (NJ).</li>
+        <li>Conducted advanced keyword research, site audits, schema markup implementation, and technical SEO fixes using SE Ranking, Ahrefs, SEMrush, and Screaming Frog.</li>
+        <li>Optimized landing pages, blog content, and web assets for organic growth with a focus on local search and topical authority.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">SEO Executive</div>
+        <span class="job-date">Jul 2022 – Jan 2024</span>
+      </div>
+      <div class="job-company">Gaditek</div>
+      <div class="job-meta">Karachi, Pakistan</div>
+      <ul>
+        <li>Executed keyword research, content optimization, and technical SEO fixes for multiple client websites.</li>
+        <li>Conducted site audits, competitive research, and performance tracking to improve keyword rankings and organic traffic.</li>
+        <li>Optimized blogs, landing pages, and web assets for organic performance; provided content audit reports with improvement recommendations.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">Social Media Manager</div>
+        <span class="job-date">Mar 2022 – Aug 2024</span>
+      </div>
+      <div class="job-company">UMR.com.pk</div>
+      <div class="job-meta">Karachi, Pakistan</div>
+      <ul>
+        <li>Managed social campaigns across platforms, increasing brand awareness and audience engagement.</li>
+        <li>Created visual content using Canva and scheduled posts via Buffer and Zoho Social.</li>
+        <li>Tracked performance metrics and executed audience growth strategies.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="section-title">Education & Certifications</div>
+    <div class="two-col">
+      <div class="edu-card">
+        <div class="edu-item">
+          <div class="edu-degree">Bachelor of Arts – Economics</div>
+          <div class="edu-school">University of Karachi &nbsp;·&nbsp; 2016</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree">Diploma in Digital Marketing</div>
+          <div class="edu-school">IDM Pakistan &nbsp;·&nbsp; 2021</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <ul class="cert-list">
+          <li><span class="cert-check">✓</span> Google Analytics Certification</li>
+          <li><span class="cert-check">✓</span> HubSpot Content Marketing Certification</li>
+          <li><span class="cert-check">✓</span> Meta Ads Training (Internal)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Qurat-ul-ain Wahaj &nbsp;·&nbsp; Senior SEO Executive &nbsp;·&nbsp; quratulainwahaj@gmail.com</p>
+</footer>
+
+</body>
+</html>
